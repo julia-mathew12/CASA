@@ -1,0 +1,16 @@
+
+**Admin Login Details**
+
+Username: admin
+Password: codeastro.com
+
+Owner Login:
+email:hhhh@gmail.com
+password:hhhh1
+
+student Login:
+email:hhhh@gmail.com
+password:hhhh
+
+
+
